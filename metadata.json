@@ -1,0 +1,5 @@
+{
+  "name": "defect version copilot",
+  "description": "针对 CRM 产品经理的智能决策支持系统，基于风险、角色和 Sprint 周期判断缺陷修复版本。",
+  "requestFramePermissions": []
+}
